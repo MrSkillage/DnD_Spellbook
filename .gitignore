@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Environment variables 
+.env
+*.env
+.env.local
+.env.*.local
+
+# Docker
+postgres_data/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
